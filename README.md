@@ -22,6 +22,7 @@ Pull requests should only be for visual / functional changes, or projects/produc
 
 * [categories.json](https://apis.guru/awesome-openapi3/api/categories.json)
 * [tools.json](https://apis.guru/awesome-openapi3/api/tools.json)
+* [SpecStream Data Catalog](https://specstream.ai/data) : 17M+ structured CSV datasets across 105+ families covering global companies, legal subprocessors, SEC filings, and patents with source URLs.
 
 The raw data contains OpenAPI 2.0 and Swagger 1.x-related projects.
 
